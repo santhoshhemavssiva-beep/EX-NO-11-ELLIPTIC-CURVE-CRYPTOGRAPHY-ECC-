@@ -132,7 +132,7 @@ int main() {
 
 ## Output:
 
-![Uploading image.png…]()
+<img width="897" height="365" alt="image" src="https://github.com/user-attachments/assets/01c95822-657b-4046-acf2-a5627ee3123e" />
 
 
 ## Result:
